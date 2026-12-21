@@ -5,7 +5,7 @@ Gathered utilities to simplify concurrent programming, like for doing x number o
 ## Install
 
 ```
-go get github.com/dentech-floss/concurrency@v0.1.0
+go get github.com/dentech-floss/concurrency@v0.1.3
 ```
 
 ## Usage
